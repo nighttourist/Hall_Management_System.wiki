@@ -19,7 +19,7 @@ Actor: Hall Administrator
    - Category: [Select a category from the provided options]
 6. The Hall Administrator may optionally attach files or links to the notice for additional information.
 7. The Hall Administrator submits the notice creation form. 
-       ### ###  Alternative Scenario B: 
+       ### ### Alternative Scenario B: 
            - If required fields are not filled or validation fails:
            a. The system displays error messages indicating the validation issues.
            b. The Hall Administrator corrects the errors and resubmits the form.
