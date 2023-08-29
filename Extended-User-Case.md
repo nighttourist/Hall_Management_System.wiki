@@ -3,7 +3,7 @@ Actor: Hall Administrator
 ### Preconditions:
 - The Hall Administrator is logged into the system.
 - The Hall Administrator has the necessary permissions to create notices.
-## Postconditions:
+### Postconditions:
 - A new notice is successfully created and added to the notice board.
 ### Main Success Scenario:
 1. The Hall Administrator accesses the system and navigates to the administrative dashboard.
@@ -12,14 +12,14 @@ Actor: Hall Administrator
 4. The system displays a form for entering notice details. 
      ### ### Alternative Scenario A:
     - The Hall Administrator decides not to create a notice:
-    - The Hall Administrator cancels the notice creation process, and the system returns to the administrative dashboard.
+    a. The Hall Administrator cancels the notice creation process, and the system returns to the administrative dashboard.
 5. The Hall Administrator fills in the required notice details:
    - Title: [Enter the title of the notice]
    - Description: [Enter the description of the notice]
    - Category: [Select a category from the provided options]
 6. The Hall Administrator may optionally attach files or links to the notice for additional information.
 7. The Hall Administrator submits the notice creation form. 
-       ### ### Alternative Scenario B: 
+       ### ### Alternative Scenario B:
            - If required fields are not filled or validation fails:
            a. The system displays error messages indicating the validation issues.
            b. The Hall Administrator corrects the errors and resubmits the form.
