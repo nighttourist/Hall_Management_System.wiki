@@ -1,10 +1,10 @@
 
 ##  Registration
-As a student I can registration for the hall.
+  As a student I can registration for the hall.
 ###  Confirmation 
--When a student registers for a hall he/she will put all her information.
--After registration all information will be store in the database
--When registration will done she/he will confirm the registration with email and also provide a student card.
+- When a student registers for a hall he/she will put all her information.
+- After registration all information will be store in the database.
+- When registration will done she/he will confirm the registration with email and also provide a student card.
 ## Hall Allotment
   As a student, I want to be automatically allotted to a suitable hall within the university based on my preferences and availability.
 ###  Confirmation 
@@ -18,9 +18,9 @@ As a student I can registration for the hall.
 - Regular reports will be generated for administrators to assess the success and efficiency of the allotment process.
 ## Room Allocation
  As a student,
- 1)I can apply for a room(2 or 4).
- 2)I can also discharge my room.
- 3)I can also change my room.
+ 1. I can apply for a room(2 or 4).
+ 2. I can also discharge my room.
+ 3. I can also change my room.
 ###  Confirmation 
 - System will update data into the database When a student will discharge a room system will update the room status from booked to available. Besides 
   when he/she request for discharge system will check if he/she pay his/her all bill or not.
