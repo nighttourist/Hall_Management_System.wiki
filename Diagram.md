@@ -10,7 +10,7 @@
 ![](https://github.com/nighttourist/Hall_Management_System/blob/main/wiki_iamges/SD_02.drawio.png)
 
 ### Bill Payment
-https://github.com/nighttourist/Hall_Management_System/blob/main/wiki_iamges/SD-03.drawio.png
+![](https://github.com/nighttourist/Hall_Management_System/blob/main/wiki_iamges/SD-03.drawio.png)
 
 
 ## State Chart Diagram
